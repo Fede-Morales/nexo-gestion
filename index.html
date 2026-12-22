@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nexo · Gestión comercial</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <button id="shade" data-action="menu" aria-label="Cerrar menú"></button>
+  <aside id="sidebar">
+    <div class="brand">
+      <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="#94acff" d="M2 32V9l9-6v23zm23 1V10l9-6v23z"/>
+        <path fill="#537bff" d="M11 3l14 15 0 15L11 18z"/>
+      </svg>Nexo
+    </div>
+    <nav aria-label="Principal"></nav>
+    <div class="bottom">
+      <button data-action="about"><i data-icon="help"></i>Acerca de la demo</button>
+      <div class="profile"><span class="avatar">VM</span><div>Valentina Molina<small>Administradora</small></div></div>
+    </div>
+  </aside>
+  <header>
+    <button id="mobile" data-action="menu" aria-label="Menú" aria-expanded="false" aria-controls="sidebar"><i data-icon="menu"></i></button>
+    <div class="business"><i data-icon="store"></i>Estudio Norte</div>
+    <button class="search" data-action="search" aria-label="Buscar"><i data-icon="search"></i><span>Buscar en Nexo...</span><kbd>Ctrl K</kbd></button>
+    <button class="bell" data-action="alerts" aria-label="Alertas de stock"><i data-icon="bell"></i></button>
+    <button class="avatar" data-action="profile" aria-label="Perfil de Valentina Molina">VM</button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
